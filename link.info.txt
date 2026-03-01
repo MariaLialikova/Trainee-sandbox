@@ -1,0 +1,5 @@
+total 4
+lrwxrwxrwx 1 trainee_dev trainee_dev 13 Feb  2 21:57 current_config -> config_v1.txt
+-rw-rw-r-- 1 trainee_dev trainee_dev  0 Feb  3 11:30 link.info.txt
+-rw-rw-r-- 1 trainee_dev trainee_dev 66 Feb  3 11:26 results1.txt
+-rw-rwxr-- 1 trainee_dev devs         0 Feb  2 22:20 script.sh
